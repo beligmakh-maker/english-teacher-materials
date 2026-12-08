@@ -1,40 +1,45 @@
 # Weekly Teaching Updates
 
-**Period:** 2026-12-07 → 2026-12-13
+**Period:** 2026-12-01 → 2026-12-08
 **Scope:** GitHub — `beligmakh-maker/english-teacher-materials` (own repo), `frappe/education`, `turingschool/lesson_plans`
 
 ## 1. Commits (last 7 days)
 
-- **Own repo (`english-teacher-materials`): 1 commit** — `Add Weekly_Teaching_Updates.md` (2026-12-06, +44 lines): the first weekly summary, added to the repo root.
-- **frappe/education (develop): 0 commits** — no activity this week after the Dec 4 frappe-ui v1 migration.
+- **Own repo (`english-teacher-materials`): 2 commits** — the first `Weekly_Teaching_Updates.md` summary and its weekly refresh.
+- **frappe/education (develop): 5 commits** (all Dec 4, by @tuwafula):
+  1. **chore(student-portal): migrate frontend to frappe-ui v1** (PR #553 merged) — Vite 2 → 5.4, Vue 3.5, Tailwind 3.4.17, Node ≥ 20.19; Feather icons → Lucide; new toast/dialog/popover APIs; stale `Login.vue` removed. ~3,400 lines changed.
+  2. fix: install frontend build tools as dependencies
+  3. ci: run the MariaDB service on 11.8
+  4. style: apply Prettier formatting to student portal and sidebar banner
+  5. Supporting fix for the frappe-ui v1 migration.
 - **turingschool/lesson_plans: 0 commits.**
 
-## 2. New Issues
+## 2. New Issues (last 7 days)
 
-**None** in the last 7 days (frappe/education: 0).
+None this week. Still open and relevant:
+- **#551** — Student Report Generation Tool crashes on "Print Report Card" (`count(student) as count` not allowed).
+- **#552** — Assessment Result chart TypeError on Frappe 16 (`frm.dashboard.chart_area.empty is not a function`).
 
-Previously open, still relevant:
-- **#551** — Student Report Generation Tool crashes on "Print Report Card" (Frappe Cloud).
-- **#552** — Assessment Result chart TypeError on Frappe 16.
+## 3. New Pull Requests (last 7 days) — 3
 
-## 3. Pull Requests
+1. **PR #556** (Dec 7, @tuwafula) — **feat(admissions): add admission pipeline, applicant portal and promotion**. Largest new feature: a full admissions workflow with applicant portal.
+2. **PR #555** (Dec 7, @dhirajsingh-rgb) — **fix: use dict syntax for report card attendance count query** — directly targets the #551 report-card crash; good news for term report cards once merged.
+3. **PR #554** (Dec 7, @sokumon) — **refactor: serve the admission lists from their own pages**.
 
-**None created or updated** in the last 7 days.
-
-Watch list (still open, no movement this week):
-- **PR #544** — find students/users by email instead of user ID (Frappe v17 compatibility).
-- **PR #545** — remove tracked broken `node_modules` symlink.
-- **PR #541** — v16 fix: blank instructor rows breaking Student Group link search.
+Previously open, no movement: PRs #544 (email vs user ID), #545 (broken symlink), #541 (v16 blank-instructor fix), #543 (portal security hardening).
 
 ## 4. New Methodologies & Resources
 
-- **Nothing new this week** — no TPR, GrapeSEED, or other teaching-method resources added in any monitored repository. All recent activity remained platform engineering.
-- The refreshed **Student Portal** (frappe-ui v1) from last week remains the only notable new resource for classroom/admin use.
+- **No new teaching methodologies** (TPR, GrapeSEED, etc.) added anywhere this week — activity remains school-management platform work.
+- **New resources for school administration:**
+  - **Admissions pipeline + applicant portal** (PR #556) — end-to-end application tracking, if adopted.
+  - **Modernized Student Portal** (frappe-ui v1, merged) — refreshed calendar, fees, grades and attendance pages.
+  - **Report-card fix pending** (PR #555) — watch for merge to clear the #551 crash.
 
-## Notes & Next Steps
+## Next Steps
 
-1. The repo now has its first file (`Weekly_Teaching_Updates.md`). Adding lesson materials (TPR activities, phonics cards, EGE prep sheets) would give future scans real teaching content to track.
-2. Report-card bugs #551/#552 remain unfixed — hold off on term report cards if your school runs Frappe Education on Frappe 16.
+1. Add actual lesson materials to your repo (TPR activities, phonics cards, EGE prep sheets) so future scans track teaching content.
+2. Watch PR #555 — merging it should fix report-card printing.
 
 ---
-*Generated automatically by Ая on 2026-12-13.*
+*Generated automatically by Ая on 2026-12-08.*
