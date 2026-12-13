@@ -1,32 +1,35 @@
 # Weekly Teaching Updates
 
-**Period:** 2026-12-05 → 2026-12-12
+**Period:** 2026-12-06 → 2026-12-13
 **Scope:** GitHub — `beligmakh-maker/english-teacher-materials` (own repo), `frappe/education`, `turingschool/lesson_plans`
 
 ## 1. Commits (last 7 days)
 
-- **Own repo (`english-teacher-materials`): 6 commits** — weekly summary updates.
-- **frappe/education (develop): 0 new commits** — but major merges landed on the `revamp/main` branch (below).
+- **Own repo (`english-teacher-materials`): 7 commits** — weekly summary updates.
+- **frappe/education (develop): 0 new commits** — the core revamp continues on `revamp/main` (below).
 - **turingschool/lesson_plans: 0 commits.**
 
 ## 2. New Issues (last 7 days)
 
 **None.** Still open: #551 (report-card print crash), #552 (assessment chart TypeError), #557 (Fees cannot be saved on v15).
 
-## 3. Pull Requests — 3 new
+## 3. Pull Requests — 2 new (both merged Dec 12 → `revamp/main`)
 
-1. **PR #563** (open, targets version-16) — **fix: render the assessment result chart on Frappe 16** — closes #552. `chart_area.empty()` no longer exists on Frappe 16; switched to `frm.dashboard.render_graph`. 1-line fix, awaiting review.
-2. **PR #564** (merged Dec 11 → `revamp/main`) — **feat: institution profile with Company and Program overrides** — big architectural change (~1,250 lines added): a single Institution Profile doctype holds site-wide rules; Institution Settings override per Company; Program rebuilt as the program of study with its own rule overrides. `get_profile()` resolves rules in three layers with caching.
-3. **PR #565** (merged Dec 11 → `revamp/main`) — **feat: qualification and academic levels as the stage model** — new Qualification Level and Academic Level doctypes with sequence ordering and no-loop validation; replaces Program Level; Qualification Level now mandatory on Program.
+1. **PR #566** (merged, ~1,030 lines) — **feat: academic years, periods and intakes per company** — each Company now owns its academic calendar:
+   - **Academic Year** rebuilt with `start_date`/`end_date`, years may overlap (e.g. a January year next to a September one).
+   - **Academic Period** (new doctype) replaces Academic Term for new work — semesters, trimesters, quarters, modules with per-type sequence and overlap rules.
+   - **Intake** (new doctype) replaces Intake Year for admission windows.
+   - New `academic_calendar.py` helpers: `get_current_period(program, date)` and `get_program_periods(program, academic_year)`.
+2. **PR #567** (merged, ~370 lines) — **feat: share the company rules between institution doctypes** — Company auto-fill and consistency checks moved into shared helpers in `education/company.py`; new Branding section on Institution Settings with a per-Company email sender.
 
-**Still open, no movement:** PR #558 (Fees income_account fix for #557), PR #555 (report-card fix for #551), #544, #545, #541, #543.
+**Still open, no movement:** PR #563 (assessment chart fix for Frappe 16, #552), PR #558 (Fees fix, #557), PR #555 (report-card fix, #551), #544, #545, #541, #543.
 
 ## 4. New Methodologies & Resources
 
-- **No new teaching methodologies** (TPR, GrapeSEED, etc.) added anywhere this week — work continues on the school-management platform, now a major core revamp.
+- **No new teaching methodologies** (TPR, GrapeSEED, etc.) added anywhere this week — the revamp of the school-management core continues.
 - **Resource notes:**
-  - **Stage model is in** — programs can now ladder through qualification levels (e.g. Primary → Diploma → Bachelor) and academic stages (Grade 7, Year 2, Module II), which will matter for multi-stage schools.
-  - **Institution profiles** mean multi-branch setups can differ per Company/Program without forking rules.
+  - **Per-company academic calendars** are in — multi-branch schools can run different year structures (semesters vs. modules vs. rolling intakes) side by side on one site.
+  - Shared Company-rule helpers + branding (logo, letterhead, email sender per Company) tidy up multi-institution deployments.
 
 ## Next Steps
 
@@ -34,4 +37,4 @@
 2. Watch PR #563 (assessment chart fix) and the long-idle PR #558 / #555.
 
 ---
-*Generated automatically by Ая on 2026-12-12.*
+*Generated automatically by Ая on 2026-12-13.*
