@@ -1,11 +1,11 @@
 # Weekly Teaching Updates
 
-**Period:** 2026-12-11 → 2026-12-18
+**Period:** 2026-12-12 → 2026-12-19
 **Scope:** GitHub — `beligmakh-maker/english-teacher-materials` (own repo), `frappe/education`, `turingschool/lesson_plans`
 
 ## 1. Commits (last 7 days)
 
-- **Own repo (`english-teacher-materials`): 12 commits** — weekly summary updates.
+- **Own repo (`english-teacher-materials`): 13 commits** — weekly summary updates.
 - **frappe/education (develop): 0 new commits** — the revamp continues on `revamp/main` (last merge Dec 16, PR #571, covered previously).
 - **turingschool/lesson_plans: 0 commits.**
 
@@ -15,7 +15,7 @@
 
 ## 3. Pull Requests — 0 new
 
-No new PRs this week. Last week's merges remain the latest changes on `revamp/main`: **PR #570** (rebuilt, versioned grading scales) and **PR #571** (Program Curriculum with credits, categories and versions), both merged Dec 16.
+No new PRs this week. Latest changes on `revamp/main` remain the Dec 16 merges: **PR #570** (rebuilt, versioned grading scales) and **PR #571** (Program Curriculum with credits, categories and versions).
 
 **Still open, no movement:** PR #568 (Docker image fix), PR #563 (assessment chart fix, #552), PR #558 (Fees fix, #557), PR #555 (report-card fix, #551), #544, #545, #541, #543.
 
@@ -30,4 +30,4 @@ No new PRs this week. Last week's merges remain the latest changes on `revamp/ma
 2. Watch PR #568 (Docker image fix) and the long-idle PR #563 / #558 / #555.
 
 ---
-*Generated automatically by Ая on 2026-12-18.*
+*Generated automatically by Ая on 2026-12-19.*
