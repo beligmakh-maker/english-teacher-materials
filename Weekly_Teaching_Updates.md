@@ -1,12 +1,12 @@
 # Weekly Teaching Updates
 
-**Period:** 2026-12-18 → 2026-12-25
+**Period:** 2026-12-19 → 2026-12-26
 **Scope:** GitHub — `beligmakh-maker/english-teacher-materials` (own repo), `frappe/education`, `turingschool/lesson_plans`
 
 ## 1. Commits (last 7 days)
 
-- **Own repo (`english-teacher-materials`): 7 commits** — all weekly summary refreshes of this file; no lesson content added yet.
-- **frappe/education: 0 new commits this week** — last activity remains the Dec 22 merge of PR #574 (Frappe Cloud trial banner in the sidebar), covered previously.
+- **Own repo (`english-teacher-materials`): 8 commits** — weekly summary refreshes of this file only; still no lesson content committed.
+- **frappe/education: 0 new commits this week** — last activity remains the Dec 22 merge of PR #574 (Frappe Cloud trial banner in the sidebar).
 - **turingschool/lesson_plans: 0 commits** — no activity.
 
 ## 2. New Issues (last 7 days)
@@ -20,14 +20,14 @@
 
 ## 3. Pull Requests — 0 new
 
-No new PRs opened this week. Recent history: PR #574 (trial banner) merged Dec 22; PR #572 (cohorts with curriculum versions and study modes, opened Dec 21) shows closed — final merge state still unconfirmed.
+No new PRs this week. Recent history: PR #574 (trial banner) merged Dec 22; PR #572 (cohorts with curriculum versions and study modes, opened Dec 21) shows closed — final merge state still unconfirmed.
 
 **Still open, no movement:** PR #568 (Docker image fix), PR #563 (assessment chart fix, → #552), PR #558 (Fees fix, → #557), PR #555 (report-card fix, → #551), plus #544, #545, #541, #543.
 
 ## 4. New Methodologies & Resources
 
-- **No new teaching methodologies this week** — no TPR, GrapeSEED, or similar additions across the tracked repos. A quiet week.
-- **Standing resource:** issue #573 still holds a complete, copy-paste-ready **LINE + Google Sheets homework tracker** (Apps Script) with student registration, "check missing work" commands, Flex status cards, and weekly reminder pushes — easily adaptable from LINE to Telegram or VK for your classes.
+- **No new teaching methodologies this week** — nothing on TPR, GrapeSEED, or similar across the tracked repos. A quiet holiday week.
+- **Standing resource:** issue #573 still holds a complete, copy-paste-ready **LINE + Google Sheets homework tracker** (Apps Script) — student registration, "check missing work" commands, Flex status cards, weekly reminder pushes with quota guard (max 40 pushes/run). Easily adaptable from LINE to Telegram or VK for your classes.
 - **Standing:** the `revamp/main` branch carries Units, rebuilt Students/Guardians/campus modules, versioned grading scales, program curricula (#569–#571) and cohorts (#572).
 
 ## Next Steps
@@ -37,4 +37,4 @@ No new PRs opened this week. Recent history: PR #574 (trial banner) merged Dec 2
 3. Watch the long-idle fix PRs #563 / #558 / #555 and #568 for maintainer response.
 
 ---
-*Generated automatically by Ая on 2026-12-25.*
+*Generated automatically by Ая on 2026-12-26.*
