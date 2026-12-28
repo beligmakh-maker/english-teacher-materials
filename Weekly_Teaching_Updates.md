@@ -1,6 +1,6 @@
 # Weekly Teaching Updates
 
-**Period:** 2026-12-20 → 2026-12-27
+**Period:** 2026-12-21 → 2026-12-28
 **Scope:** GitHub — `beligmakh-maker/english-teacher-materials` (own repo), `frappe/education`, `turingschool/lesson_plans`
 
 ## 1. Commits (last 7 days)
@@ -18,12 +18,11 @@
 - #557 — Fees cannot be saved on v15
 - #573 — LINE + Google Sheets homework tracker (off-topic for frappe/education, but useful)
 
-## 3. Pull Requests
+## 3. Pull Requests — 0 new this week
 
-- **NEW: PR #577 — fix: include Fee Plan invoices in the "Program wise Fee Collection" report.** Fee Plan invoices were missing from the report entirely, and invoices posted on the To Date were excluded. Fix corrects the join and includes the To Date, with a new test. Open, not merged.
-- **No other new PRs.** PR #574 (trial banner) merged Dec 22; PR #572 (cohorts with curriculum versions/study modes) still shows closed, final merge state unconfirmed.
+PR #577 (Fee Plan invoices fix) opened Dec 26 — just outside this week's window, still open and unmerged. PR #574 (trial banner) merged Dec 22; PR #572 (cohorts with curriculum versions/study modes) closed Dec 21, final merge state unconfirmed.
 
-**Still open, no movement:** PR #568 (Docker image fix), PR #563 (assessment chart fix, → #552), PR #558 (Fees fix, → #557), PR #555 (report-card fix, → #551), plus #544, #545, #541, #543.
+**Still open, no movement:** PR #568 (Docker image fix), PR #563 (assessment chart fix, → #552), PR #558 (Fees fix, → #557), PR #555 (report-card fix, → #551), plus #544, #545.
 
 ## 4. New Methodologies & Resources
 
@@ -35,7 +34,7 @@
 
 1. Add lesson materials to your own repo (TPR activity cards, phonics flashcards, EGE prep sheets) so future weekly scans track teaching content, not just summary refreshes.
 2. Confirm the final state of PR #572 (merged or abandoned).
-3. Watch new PR #577 plus the long-idle fix PRs #563 / #558 / #555 and #568 for maintainer response.
+3. Watch PR #577 and the long-idle fix PRs #563 / #558 / #555 / #568 for maintainer response.
 
 ---
-*Generated automatically by Ая on 2026-12-27.*
+*Generated automatically by Ая on 2026-12-28.*
