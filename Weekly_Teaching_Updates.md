@@ -1,6 +1,6 @@
 # Weekly Teaching Updates
 
-**Period:** 2026-12-22 → 2026-12-29
+**Period:** 2026-12-23 → 2026-12-31
 **Scope:** GitHub — `beligmakh-maker/english-teacher-materials` (own repo), `frappe/education`, `turingschool/lesson_plans`
 
 ## 1. Commits (last 7 days)
@@ -22,7 +22,7 @@
 
 PR #577 (Fee Plan invoices fix) opened Dec 26, still open and unmerged. PR #574 (trial banner) merged Dec 22; PR #572 (cohorts with curriculum versions/study modes) closed Dec 21, final merge state unconfirmed.
 
-**Still open, no movement:** PR #568 (Docker image fix), PR #563 (assessment chart fix, → #552), PR #558 (Fees fix, → #557), PR #555 (report-card fix, → #551), plus #544, #545.
+**Still open, no movement:** PR #568 (Docker image fix), PR #563 (assessment chart fix, → #552), PR #558 (Fees fix, → #557), PR #555 (report-card fix, → #551), plus #544, #545, #554.
 
 ## 4. New Methodologies & Resources
 
@@ -37,4 +37,4 @@ PR #577 (Fee Plan invoices fix) opened Dec 26, still open and unmerged. PR #574 
 3. Watch PR #577 and the long-idle fix PRs #563 / #558 / #555 / #568 for maintainer response.
 
 ---
-*Generated automatically by Ая on 2026-12-29.*
+*Generated automatically by Ая on 2026-12-31.*
