@@ -1,6 +1,6 @@
 # Weekly Teaching Updates
 
-**Period:** 2026-12-23 → 2026-12-31
+**Period:** 2026-12-25 → 2027-01-01
 **Scope:** GitHub — `beligmakh-maker/english-teacher-materials` (own repo), `frappe/education`, `turingschool/lesson_plans`
 
 ## 1. Commits (last 7 days)
@@ -37,4 +37,4 @@ PR #577 (Fee Plan invoices fix) opened Dec 26, still open and unmerged. PR #574 
 3. Watch PR #577 and the long-idle fix PRs #563 / #558 / #555 / #568 for maintainer response.
 
 ---
-*Generated automatically by Ая on 2026-12-31.*
+*Generated automatically by Ая on 2027-01-01.*
